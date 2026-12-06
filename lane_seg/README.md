@@ -79,16 +79,6 @@ The second command writes `metrics.csv` and overlay pictures to `~/runs/b0_v1/pr
 
 Report both. Planned extra metrics for the uncertainty work: error-detection AUROC, ECE, and milliseconds per frame.
 
-## Plan
-
-| Part | Owner |
-|---|---|
-| SegFormer-B0 baseline (`train.py`), simplex-head uncertainty, small ensemble, BEV warp with distance-based uncertainty, brightness sweep | Abhinaya |
-| Second model (U-Net with a MobileNet or ResNet18 encoder), max-softmax/entropy, temperature scaling, MC dropout in the decode head, shared `eval.py` and results file | Teammate |
-| Timing on the Raspberry Pi 5 (exported ONNX models) | When the Pi is available |
-
-Until the Pi is available, report laptop CPU timings only, labelled as such ("x86 laptop CPU, N threads"), plus parameters and multiply-adds. Do not present them as Pi numbers.
-
 ## Results
 
 Filled in as experiments finish.
@@ -106,6 +96,3 @@ Filled in as experiments finish.
 - Floor is glossy, so reflections and glare resemble markings. Brightness robustness is untested so far.
 - Lighting, exposure and the camera settings used for each recording should be noted when new data is added.
 
-## Notes on authorship
-
-Parts of this code were written with AI assistance (Claude). Check the requirements of the venue or institution before publication and update this section accordingly.
